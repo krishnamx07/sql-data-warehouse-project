@@ -1,5 +1,7 @@
 # Data Warehouse and Analytics Project
 
+**[View the live sales dashboard](https://sql-warehouse-showcase.vercel.app/)** — Explore monthly revenue, category sales, and top products using a snapshot of the Gold layer.
+
 Welcome to the **Data Warehouse and Analytics Project** repository! 🚀
 
 This project demonstrates the design and implementation of a modern Data Warehouse using SQL Server. The solution consolidates data from multiple source systems (ERP and CRM), transforms raw datasets into clean and standardized information, and delivers business-ready analytical models for reporting and decision-making.
