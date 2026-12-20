@@ -1,5 +1,7 @@
 # Data Warehouse and Analytics Project
 
+**[Open the interactive Power BI report](https://app.powerbi.com/view?r=eyJrIjoiMjEyNzU4OGItN2YzMS00NTc5LTliZjYtYWQ0N2MyMGFhOWMzIiwidCI6ImQxZjE0MzQ4LWYxYjUtNGEwOS1hYzk5LTdlYmYyMTNjYmM4MSIsImMiOjEwfQ%3D%3D)** — Explore revenue, orders, and buyers across Executive Overview, Product Performance, and Customer Markets. Filter by year, product category, or customer country.
+
 **[View the live sales dashboard](https://sql-warehouse-showcase.vercel.app/)** — Explore monthly revenue, category sales, and top products using a snapshot of the Gold layer.
 
 Welcome to the **Data Warehouse and Analytics Project** repository! 🚀
