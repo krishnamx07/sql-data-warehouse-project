@@ -13,25 +13,14 @@ jobs:
     env:
       TZ: Asia/Kolkata
     steps:
-      - name: Select today's repository
-        id: rotation
-        run: |
-          day=$(date +%F)
-          echo "day=$day" >> "$GITHUB_OUTPUT"
-          if (( $(date -u -d "$day" +%s) / 86400 % 6 == 0 )); then
-            echo "selected=true" >> "$GITHUB_OUTPUT"
-          fi
       - uses: actions/checkout@v4
-        if: steps.rotation.outputs.selected == 'true'
         with:
           ref: main
           fetch-depth: 0
       - name: Verify README and tracked files
-        if: steps.rotation.outputs.selected == 'true'
-        env:
-          DAY: ${{ steps.rotation.outputs.day }}
         run: |
           set -eu
+          DAY=$(date +%F)
           test -s README.md
           iconv -f UTF-8 -t UTF-8 README.md >/dev/null
           git fsck --no-dangling
